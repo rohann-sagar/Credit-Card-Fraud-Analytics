@@ -1,0 +1,134 @@
+// ============================================================================
+// Project 7: Credit Card Transaction and Fraud Pattern Analysis
+// File: dax_measures.dax
+// Purpose: Complete DAX Measure Library for Power BI Star Schema
+// ============================================================================
+
+// --- 1. Volume & Financial Baseline ---
+Total Transactions = COUNTROWS(fact_card_transactions)
+
+Total Transaction Volume ($) = SUM(fact_card_transactions[amount_usd])
+
+Average Ticket Size ($) = AVERAGE(fact_card_transactions[amount_usd])
+
+// --- 2. Fraud & Flagging Counts ---
+Labelled Fraud Txns =
+CALCULATE(
+    COUNTROWS(fact_card_transactions),
+    fact_card_transactions[is_fraud_label] = 1
+)
+
+Flagged Fraud Txns =
+CALCULATE(
+    COUNTROWS(fact_card_transactions),
+    fact_card_transactions[is_flagged_fraud] = 1
+)
+
+Labelled Fraud Rate (%) =
+DIVIDE([Labelled Fraud Txns], [Total Transactions], 0)
+
+Alert Rate (%) =
+DIVIDE([Flagged Fraud Txns], [Total Transactions], 0)
+
+// --- 3. Confusion Matrix Components ---
+True Positives (TP) =
+CALCULATE(
+    COUNTROWS(fact_card_transactions),
+    fact_card_transactions[is_flagged_fraud] = 1,
+    fact_card_transactions[is_fraud_label] = 1
+)
+
+False Positives (FP) =
+CALCULATE(
+    COUNTROWS(fact_card_transactions),
+    fact_card_transactions[is_flagged_fraud] = 1,
+    fact_card_transactions[is_fraud_label] = 0
+)
+
+False Negatives (FN) =
+CALCULATE(
+    COUNTROWS(fact_card_transactions),
+    fact_card_transactions[is_flagged_fraud] = 0,
+    fact_card_transactions[is_fraud_label] = 1
+)
+
+True Negatives (TN) =
+CALCULATE(
+    COUNTROWS(fact_card_transactions),
+    fact_card_transactions[is_flagged_fraud] = 0,
+    fact_card_transactions[is_fraud_label] = 0
+)
+
+// --- 4. Imbalance-Aware Evaluation KPIs ---
+Precision =
+DIVIDE([True Positives (TP)], [True Positives (TP)] + [False Positives (FP)], 0)
+
+Recall (Detection Rate) =
+DIVIDE([True Positives (TP)], [True Positives (TP)] + [False Negatives (FN)], 0)
+
+F1 Score =
+VAR P = [Precision]
+VAR R = [Recall (Detection Rate)]
+RETURN
+IF(P + R > 0, DIVIDE(2 * P * R, P + R), 0)
+
+False Positive Rate (FPR) =
+DIVIDE([False Positives (FP)], [False Positives (FP)] + [True Negatives (TN)], 0)
+
+Lift Over Random =
+DIVIDE([Precision], [Labelled Fraud Rate (%)], 0)
+
+// --- 5. Financial Exposure & Value Capture ---
+Total Fraud Exposure ($) =
+CALCULATE(
+    SUM(fact_card_transactions[amount_usd]),
+    fact_card_transactions[is_fraud_label] = 1
+)
+
+Fraud Loss Prevented ($) =
+CALCULATE(
+    SUM(fact_card_transactions[amount_usd]),
+    fact_card_transactions[is_flagged_fraud] = 1,
+    fact_card_transactions[is_fraud_label] = 1
+)
+
+Missed Fraud Leakage ($) =
+CALCULATE(
+    SUM(fact_card_transactions[amount_usd]),
+    fact_card_transactions[is_flagged_fraud] = 0,
+    fact_card_transactions[is_fraud_label] = 1
+)
+
+Fraud Value Capture (%) =
+DIVIDE([Fraud Loss Prevented ($)], [Total Fraud Exposure ($)], 0)
+
+// --- 6. Midnight & Velocity Diagnostics ---
+Midnight Fraud Rate (%) =
+VAR MidnightTxns =
+    CALCULATE(COUNTROWS(fact_card_transactions), fact_card_transactions[is_midnight_window] = 1)
+VAR MidnightFraud =
+    CALCULATE(
+        COUNTROWS(fact_card_transactions),
+        fact_card_transactions[is_midnight_window] = 1,
+        fact_card_transactions[is_fraud_label] = 1
+    )
+RETURN
+DIVIDE(MidnightFraud, MidnightTxns, 0)
+
+Velocity Burst Alerts =
+CALCULATE(
+    COUNTROWS(fact_card_transactions),
+    fact_card_transactions[rule_r1_velocity] = 1
+)
+
+Impossible Travel Alerts =
+CALCULATE(
+    COUNTROWS(fact_card_transactions),
+    fact_card_transactions[rule_r4_impossible_travel] = 1
+)
+
+Critical Auto-Hold Alerts =
+CALCULATE(
+    COUNTROWS(fact_card_transactions),
+    fact_card_transactions[risk_band] = "Critical (Auto-Hold)"
+)

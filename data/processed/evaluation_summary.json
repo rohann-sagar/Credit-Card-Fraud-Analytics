@@ -1,0 +1,13 @@
+{
+  "dataset_total_txns": 49314,
+  "labelled_fraud_txns": 794,
+  "labelled_fraud_rate_pct": 1.6101,
+  "composite_flagged_txns": 746,
+  "composite_precision": 0.7225,
+  "composite_recall": 0.6788,
+  "composite_f1": 0.7,
+  "composite_fpr": 0.004266,
+  "composite_value_capture_pct": 91.67,
+  "midnight_labelled_fraud": 282,
+  "midnight_flagged_fraud": 277
+}

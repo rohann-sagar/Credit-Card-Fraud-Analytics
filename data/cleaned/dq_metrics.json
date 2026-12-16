@@ -1,0 +1,15 @@
+{
+  "raw_row_count": 49604,
+  "raw_fraud_count": 794,
+  "casing_standardized_count": 150,
+  "missing_city_imputed": 95,
+  "missing_auth_imputed": 70,
+  "invalid_timestamp_quarantined": 0,
+  "non_positive_amount_quarantined": 55,
+  "exact_duplicates_quarantined": 140,
+  "near_duplicates_quarantined": 95,
+  "orphan_fk_quarantined": 0,
+  "cleaned_row_count": 49314,
+  "cleaned_fraud_count": 794,
+  "cleaned_fraud_rate_pct": 1.6101
+}

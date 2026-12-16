@@ -1,0 +1,321 @@
+merchant_id,merchant_name,mcc_code,mcc_category,merchant_city,merchant_lat,merchant_lon,merchant_country,risk_tier
+MER_5001,Apex Mart #100,5912,Pharmacy & Healthcare,Los Angeles,34.0522,-118.2437,US,Low
+MER_5002,Metro Terminal #101,5912,Pharmacy & Healthcare,New York,40.7128,-74.006,US,Low
+MER_5003,Horizon Mart #102,5912,Pharmacy & Healthcare,Toronto,43.6532,-79.3832,CA,Low
+MER_5004,Summit Terminal #103,5732,Electronics & Gadgets,London,51.5074,-0.1278,UK,High
+MER_5005,Vertex Mart #104,4511,Airlines & Travel,Miami,25.7617,-80.1918,US,Medium
+MER_5006,BlueLine Terminal #105,5944,Luxury Retail,Frankfurt,50.1109,8.6821,DE,High
+MER_5007,NorthStar Mart #106,5812,Dining & Restaurants,New York,40.7128,-74.006,US,Low
+MER_5008,Pacific Terminal #107,4511,Airlines & Travel,Toronto,43.6532,-79.3832,CA,Medium
+MER_5009,Crescent Mart #108,5812,Dining & Restaurants,Miami,25.7617,-80.1918,US,Low
+MER_5010,Harbor Terminal #109,7011,Hotels & Lodging,New York,40.7128,-74.006,US,Medium
+MER_5011,Atlas Mart #110,6051,Wire & Quasi-Cash,San Francisco,37.7749,-122.4194,US,High
+MER_5012,Vanguard Terminal #111,4121,Transit & Rideshare,Seattle,47.6062,-122.3321,US,Low
+MER_5013,Prime Mart #112,4121,Transit & Rideshare,New York,40.7128,-74.006,US,Low
+MER_5014,Unity Terminal #113,5812,Dining & Restaurants,London,51.5074,-0.1278,UK,Low
+MER_5015,Beacon Mart #114,6051,Wire & Quasi-Cash,Los Angeles,34.0522,-118.2437,US,High
+MER_5016,Sterling Terminal #115,5651,Apparel & Department,Miami,25.7617,-80.1918,US,Medium
+MER_5017,Crown Mart #116,5812,Dining & Restaurants,Seattle,47.6062,-122.3321,US,Low
+MER_5018,Cascade Terminal #117,7011,Hotels & Lodging,San Francisco,37.7749,-122.4194,US,Medium
+MER_5019,Orbit Mart #118,5816,Digital Goods & Gaming,Seattle,47.6062,-122.3321,US,High
+MER_5020,Keystone Terminal #119,5912,Pharmacy & Healthcare,Miami,25.7617,-80.1918,US,Low
+MER_5021,Apex Mart #120,5411,Grocery & Supermarkets,New York,40.7128,-74.006,US,Low
+MER_5022,Metro Terminal #121,6051,Wire & Quasi-Cash,Boston,42.3601,-71.0589,US,High
+MER_5023,Horizon Mart #122,5732,Electronics & Gadgets,Boston,42.3601,-71.0589,US,High
+MER_5024,Summit Terminal #123,5812,Dining & Restaurants,New York,40.7128,-74.006,US,Low
+MER_5025,Vertex Mart #124,5732,Electronics & Gadgets,Toronto,43.6532,-79.3832,CA,High
+MER_5026,BlueLine Terminal #125,7011,Hotels & Lodging,Seattle,47.6062,-122.3321,US,Medium
+MER_5027,NorthStar Mart #126,5732,Electronics & Gadgets,Singapore,1.3521,103.8198,SG,High
+MER_5028,Pacific Terminal #127,5541,Fuel & Service Stations,San Francisco,37.7749,-122.4194,US,Low
+MER_5029,Crescent Mart #128,6051,Wire & Quasi-Cash,Toronto,43.6532,-79.3832,CA,High
+MER_5030,Harbor Terminal #129,5944,Luxury Retail,Chicago,41.8781,-87.6298,US,High
+MER_5031,Atlas Mart #130,5816,Digital Goods & Gaming,New York,40.7128,-74.006,US,High
+MER_5032,Vanguard Terminal #131,6051,Wire & Quasi-Cash,San Francisco,37.7749,-122.4194,US,High
+MER_5033,Prime Mart #132,5732,Electronics & Gadgets,Toronto,43.6532,-79.3832,CA,High
+MER_5034,Unity Terminal #133,5651,Apparel & Department,Seattle,47.6062,-122.3321,US,Medium
+MER_5035,Beacon Mart #134,5651,Apparel & Department,Chicago,41.8781,-87.6298,US,Medium
+MER_5036,Sterling Terminal #135,5816,Digital Goods & Gaming,Atlanta,33.749,-84.388,US,High
+MER_5037,Crown Mart #136,5912,Pharmacy & Healthcare,Seattle,47.6062,-122.3321,US,Low
+MER_5038,Cascade Terminal #137,5651,Apparel & Department,Atlanta,33.749,-84.388,US,Medium
+MER_5039,Orbit Mart #138,5816,Digital Goods & Gaming,Austin,30.2672,-97.7431,US,High
+MER_5040,Keystone Terminal #139,4511,Airlines & Travel,Frankfurt,50.1109,8.6821,DE,Medium
+MER_5041,Apex Mart #140,5944,Luxury Retail,Seattle,47.6062,-122.3321,US,High
+MER_5042,Metro Terminal #141,4511,Airlines & Travel,New York,40.7128,-74.006,US,Medium
+MER_5043,Horizon Mart #142,5944,Luxury Retail,London,51.5074,-0.1278,UK,High
+MER_5044,Summit Terminal #143,5812,Dining & Restaurants,San Francisco,37.7749,-122.4194,US,Low
+MER_5045,Vertex Mart #144,5944,Luxury Retail,Frankfurt,50.1109,8.6821,DE,High
+MER_5046,BlueLine Terminal #145,6051,Wire & Quasi-Cash,Frankfurt,50.1109,8.6821,DE,High
+MER_5047,NorthStar Mart #146,5541,Fuel & Service Stations,Seattle,47.6062,-122.3321,US,Low
+MER_5048,Pacific Terminal #147,4511,Airlines & Travel,London,51.5074,-0.1278,UK,Medium
+MER_5049,Crescent Mart #148,5651,Apparel & Department,Denver,39.7392,-104.9903,US,Medium
+MER_5050,Harbor Terminal #149,5732,Electronics & Gadgets,Denver,39.7392,-104.9903,US,High
+MER_5051,Atlas Mart #150,5541,Fuel & Service Stations,Austin,30.2672,-97.7431,US,Low
+MER_5052,Vanguard Terminal #151,5944,Luxury Retail,Singapore,1.3521,103.8198,SG,High
+MER_5053,Prime Mart #152,5411,Grocery & Supermarkets,Miami,25.7617,-80.1918,US,Low
+MER_5054,Unity Terminal #153,7011,Hotels & Lodging,San Francisco,37.7749,-122.4194,US,Medium
+MER_5055,Beacon Mart #154,4121,Transit & Rideshare,Atlanta,33.749,-84.388,US,Low
+MER_5056,Sterling Terminal #155,5411,Grocery & Supermarkets,Austin,30.2672,-97.7431,US,Low
+MER_5057,Crown Mart #156,5816,Digital Goods & Gaming,Los Angeles,34.0522,-118.2437,US,High
+MER_5058,Cascade Terminal #157,5411,Grocery & Supermarkets,Boston,42.3601,-71.0589,US,Low
+MER_5059,Orbit Mart #158,5912,Pharmacy & Healthcare,Frankfurt,50.1109,8.6821,DE,Low
+MER_5060,Keystone Terminal #159,5541,Fuel & Service Stations,Boston,42.3601,-71.0589,US,Low
+MER_5061,Apex Mart #160,6051,Wire & Quasi-Cash,Toronto,43.6532,-79.3832,CA,High
+MER_5062,Metro Terminal #161,7011,Hotels & Lodging,Chicago,41.8781,-87.6298,US,Medium
+MER_5063,Horizon Mart #162,5816,Digital Goods & Gaming,Chicago,41.8781,-87.6298,US,High
+MER_5064,Summit Terminal #163,5651,Apparel & Department,New York,40.7128,-74.006,US,Medium
+MER_5065,Vertex Mart #164,5541,Fuel & Service Stations,Denver,39.7392,-104.9903,US,Low
+MER_5066,BlueLine Terminal #165,4121,Transit & Rideshare,Seattle,47.6062,-122.3321,US,Low
+MER_5067,NorthStar Mart #166,5912,Pharmacy & Healthcare,San Francisco,37.7749,-122.4194,US,Low
+MER_5068,Pacific Terminal #167,5541,Fuel & Service Stations,Frankfurt,50.1109,8.6821,DE,Low
+MER_5069,Crescent Mart #168,5812,Dining & Restaurants,Chicago,41.8781,-87.6298,US,Low
+MER_5070,Harbor Terminal #169,5732,Electronics & Gadgets,London,51.5074,-0.1278,UK,High
+MER_5071,Atlas Mart #170,4511,Airlines & Travel,Denver,39.7392,-104.9903,US,Medium
+MER_5072,Vanguard Terminal #171,5944,Luxury Retail,Austin,30.2672,-97.7431,US,High
+MER_5073,Prime Mart #172,5732,Electronics & Gadgets,Singapore,1.3521,103.8198,SG,High
+MER_5074,Unity Terminal #173,4511,Airlines & Travel,Chicago,41.8781,-87.6298,US,Medium
+MER_5075,Beacon Mart #174,5912,Pharmacy & Healthcare,Austin,30.2672,-97.7431,US,Low
+MER_5076,Sterling Terminal #175,5912,Pharmacy & Healthcare,Singapore,1.3521,103.8198,SG,Low
+MER_5077,Crown Mart #176,5944,Luxury Retail,Atlanta,33.749,-84.388,US,High
+MER_5078,Cascade Terminal #177,5816,Digital Goods & Gaming,Boston,42.3601,-71.0589,US,High
+MER_5079,Orbit Mart #178,5816,Digital Goods & Gaming,Boston,42.3601,-71.0589,US,High
+MER_5080,Keystone Terminal #179,5651,Apparel & Department,Frankfurt,50.1109,8.6821,DE,Medium
+MER_5081,Apex Mart #180,5541,Fuel & Service Stations,Miami,25.7617,-80.1918,US,Low
+MER_5082,Metro Terminal #181,5816,Digital Goods & Gaming,Boston,42.3601,-71.0589,US,High
+MER_5083,Horizon Mart #182,5816,Digital Goods & Gaming,Boston,42.3601,-71.0589,US,High
+MER_5084,Summit Terminal #183,4511,Airlines & Travel,Austin,30.2672,-97.7431,US,Medium
+MER_5085,Vertex Mart #184,7011,Hotels & Lodging,Austin,30.2672,-97.7431,US,Medium
+MER_5086,BlueLine Terminal #185,4511,Airlines & Travel,Chicago,41.8781,-87.6298,US,Medium
+MER_5087,NorthStar Mart #186,4511,Airlines & Travel,Denver,39.7392,-104.9903,US,Medium
+MER_5088,Pacific Terminal #187,4511,Airlines & Travel,Frankfurt,50.1109,8.6821,DE,Medium
+MER_5089,Crescent Mart #188,5732,Electronics & Gadgets,Chicago,41.8781,-87.6298,US,High
+MER_5090,Harbor Terminal #189,5944,Luxury Retail,San Francisco,37.7749,-122.4194,US,High
+MER_5091,Atlas Mart #190,5944,Luxury Retail,San Francisco,37.7749,-122.4194,US,High
+MER_5092,Vanguard Terminal #191,5812,Dining & Restaurants,Boston,42.3601,-71.0589,US,Low
+MER_5093,Prime Mart #192,5912,Pharmacy & Healthcare,Toronto,43.6532,-79.3832,CA,Low
+MER_5094,Unity Terminal #193,4511,Airlines & Travel,London,51.5074,-0.1278,UK,Medium
+MER_5095,Beacon Mart #194,7011,Hotels & Lodging,Austin,30.2672,-97.7431,US,Medium
+MER_5096,Sterling Terminal #195,5912,Pharmacy & Healthcare,Boston,42.3601,-71.0589,US,Low
+MER_5097,Crown Mart #196,6051,Wire & Quasi-Cash,Toronto,43.6532,-79.3832,CA,High
+MER_5098,Cascade Terminal #197,6051,Wire & Quasi-Cash,San Francisco,37.7749,-122.4194,US,High
+MER_5099,Orbit Mart #198,5816,Digital Goods & Gaming,Atlanta,33.749,-84.388,US,High
+MER_5100,Keystone Terminal #199,7011,Hotels & Lodging,New York,40.7128,-74.006,US,Medium
+MER_5101,Apex Mart #200,5944,Luxury Retail,Chicago,41.8781,-87.6298,US,High
+MER_5102,Metro Terminal #201,4511,Airlines & Travel,Frankfurt,50.1109,8.6821,DE,Medium
+MER_5103,Horizon Mart #202,5732,Electronics & Gadgets,Miami,25.7617,-80.1918,US,High
+MER_5104,Summit Terminal #203,5541,Fuel & Service Stations,Frankfurt,50.1109,8.6821,DE,Low
+MER_5105,Vertex Mart #204,5651,Apparel & Department,Atlanta,33.749,-84.388,US,Medium
+MER_5106,BlueLine Terminal #205,4511,Airlines & Travel,San Francisco,37.7749,-122.4194,US,Medium
+MER_5107,NorthStar Mart #206,5732,Electronics & Gadgets,Los Angeles,34.0522,-118.2437,US,High
+MER_5108,Pacific Terminal #207,5732,Electronics & Gadgets,Boston,42.3601,-71.0589,US,High
+MER_5109,Crescent Mart #208,5651,Apparel & Department,Boston,42.3601,-71.0589,US,Medium
+MER_5110,Harbor Terminal #209,6051,Wire & Quasi-Cash,Austin,30.2672,-97.7431,US,High
+MER_5111,Atlas Mart #210,5411,Grocery & Supermarkets,San Francisco,37.7749,-122.4194,US,Low
+MER_5112,Vanguard Terminal #211,5541,Fuel & Service Stations,Denver,39.7392,-104.9903,US,Low
+MER_5113,Prime Mart #212,4121,Transit & Rideshare,Denver,39.7392,-104.9903,US,Low
+MER_5114,Unity Terminal #213,4511,Airlines & Travel,Atlanta,33.749,-84.388,US,Medium
+MER_5115,Beacon Mart #214,5651,Apparel & Department,Atlanta,33.749,-84.388,US,Medium
+MER_5116,Sterling Terminal #215,5944,Luxury Retail,London,51.5074,-0.1278,UK,High
+MER_5117,Crown Mart #216,5912,Pharmacy & Healthcare,Atlanta,33.749,-84.388,US,Low
+MER_5118,Cascade Terminal #217,5912,Pharmacy & Healthcare,New York,40.7128,-74.006,US,Low
+MER_5119,Orbit Mart #218,4121,Transit & Rideshare,Singapore,1.3521,103.8198,SG,Low
+MER_5120,Keystone Terminal #219,5541,Fuel & Service Stations,London,51.5074,-0.1278,UK,Low
+MER_5121,Apex Mart #220,5944,Luxury Retail,Los Angeles,34.0522,-118.2437,US,High
+MER_5122,Metro Terminal #221,7011,Hotels & Lodging,Boston,42.3601,-71.0589,US,Medium
+MER_5123,Horizon Mart #222,4121,Transit & Rideshare,Toronto,43.6532,-79.3832,CA,Low
+MER_5124,Summit Terminal #223,5651,Apparel & Department,San Francisco,37.7749,-122.4194,US,Medium
+MER_5125,Vertex Mart #224,6051,Wire & Quasi-Cash,San Francisco,37.7749,-122.4194,US,High
+MER_5126,BlueLine Terminal #225,5944,Luxury Retail,Singapore,1.3521,103.8198,SG,High
+MER_5127,NorthStar Mart #226,5912,Pharmacy & Healthcare,Chicago,41.8781,-87.6298,US,Low
+MER_5128,Pacific Terminal #227,5912,Pharmacy & Healthcare,Boston,42.3601,-71.0589,US,Low
+MER_5129,Crescent Mart #228,5812,Dining & Restaurants,Denver,39.7392,-104.9903,US,Low
+MER_5130,Harbor Terminal #229,4121,Transit & Rideshare,Seattle,47.6062,-122.3321,US,Low
+MER_5131,Atlas Mart #230,5541,Fuel & Service Stations,San Francisco,37.7749,-122.4194,US,Low
+MER_5132,Vanguard Terminal #231,5812,Dining & Restaurants,Miami,25.7617,-80.1918,US,Low
+MER_5133,Prime Mart #232,5651,Apparel & Department,Miami,25.7617,-80.1918,US,Medium
+MER_5134,Unity Terminal #233,5912,Pharmacy & Healthcare,London,51.5074,-0.1278,UK,Low
+MER_5135,Beacon Mart #234,5541,Fuel & Service Stations,Denver,39.7392,-104.9903,US,Low
+MER_5136,Sterling Terminal #235,5912,Pharmacy & Healthcare,Singapore,1.3521,103.8198,SG,Low
+MER_5137,Crown Mart #236,4511,Airlines & Travel,Frankfurt,50.1109,8.6821,DE,Medium
+MER_5138,Cascade Terminal #237,5944,Luxury Retail,Atlanta,33.749,-84.388,US,High
+MER_5139,Orbit Mart #238,5411,Grocery & Supermarkets,Boston,42.3601,-71.0589,US,Low
+MER_5140,Keystone Terminal #239,7011,Hotels & Lodging,Seattle,47.6062,-122.3321,US,Medium
+MER_5141,Apex Mart #240,5944,Luxury Retail,Chicago,41.8781,-87.6298,US,High
+MER_5142,Metro Terminal #241,5651,Apparel & Department,Chicago,41.8781,-87.6298,US,Medium
+MER_5143,Horizon Mart #242,4511,Airlines & Travel,Singapore,1.3521,103.8198,SG,Medium
+MER_5144,Summit Terminal #243,5812,Dining & Restaurants,London,51.5074,-0.1278,UK,Low
+MER_5145,Vertex Mart #244,5732,Electronics & Gadgets,Denver,39.7392,-104.9903,US,High
+MER_5146,BlueLine Terminal #245,5816,Digital Goods & Gaming,Singapore,1.3521,103.8198,SG,High
+MER_5147,NorthStar Mart #246,4511,Airlines & Travel,New York,40.7128,-74.006,US,Medium
+MER_5148,Pacific Terminal #247,5541,Fuel & Service Stations,Toronto,43.6532,-79.3832,CA,Low
+MER_5149,Crescent Mart #248,5411,Grocery & Supermarkets,Los Angeles,34.0522,-118.2437,US,Low
+MER_5150,Harbor Terminal #249,5812,Dining & Restaurants,Austin,30.2672,-97.7431,US,Low
+MER_5151,Atlas Mart #250,4121,Transit & Rideshare,Atlanta,33.749,-84.388,US,Low
+MER_5152,Vanguard Terminal #251,6051,Wire & Quasi-Cash,Austin,30.2672,-97.7431,US,High
+MER_5153,Prime Mart #252,5944,Luxury Retail,Denver,39.7392,-104.9903,US,High
+MER_5154,Unity Terminal #253,5732,Electronics & Gadgets,Miami,25.7617,-80.1918,US,High
+MER_5155,Beacon Mart #254,5912,Pharmacy & Healthcare,San Francisco,37.7749,-122.4194,US,Low
+MER_5156,Sterling Terminal #255,5732,Electronics & Gadgets,Chicago,41.8781,-87.6298,US,High
+MER_5157,Crown Mart #256,7011,Hotels & Lodging,Boston,42.3601,-71.0589,US,Medium
+MER_5158,Cascade Terminal #257,6051,Wire & Quasi-Cash,London,51.5074,-0.1278,UK,High
+MER_5159,Orbit Mart #258,5651,Apparel & Department,Seattle,47.6062,-122.3321,US,Medium
+MER_5160,Keystone Terminal #259,5651,Apparel & Department,Toronto,43.6532,-79.3832,CA,Medium
+MER_5161,Apex Mart #260,5651,Apparel & Department,Toronto,43.6532,-79.3832,CA,Medium
+MER_5162,Metro Terminal #261,5944,Luxury Retail,Toronto,43.6532,-79.3832,CA,High
+MER_5163,Horizon Mart #262,5944,Luxury Retail,New York,40.7128,-74.006,US,High
+MER_5164,Summit Terminal #263,5732,Electronics & Gadgets,Frankfurt,50.1109,8.6821,DE,High
+MER_5165,Vertex Mart #264,4121,Transit & Rideshare,Chicago,41.8781,-87.6298,US,Low
+MER_5166,BlueLine Terminal #265,5912,Pharmacy & Healthcare,Seattle,47.6062,-122.3321,US,Low
+MER_5167,NorthStar Mart #266,5816,Digital Goods & Gaming,Chicago,41.8781,-87.6298,US,High
+MER_5168,Pacific Terminal #267,7011,Hotels & Lodging,Los Angeles,34.0522,-118.2437,US,Medium
+MER_5169,Crescent Mart #268,5812,Dining & Restaurants,Boston,42.3601,-71.0589,US,Low
+MER_5170,Harbor Terminal #269,5651,Apparel & Department,Frankfurt,50.1109,8.6821,DE,Medium
+MER_5171,Atlas Mart #270,5812,Dining & Restaurants,Chicago,41.8781,-87.6298,US,Low
+MER_5172,Vanguard Terminal #271,5541,Fuel & Service Stations,Atlanta,33.749,-84.388,US,Low
+MER_5173,Prime Mart #272,5816,Digital Goods & Gaming,Boston,42.3601,-71.0589,US,High
+MER_5174,Unity Terminal #273,5651,Apparel & Department,New York,40.7128,-74.006,US,Medium
+MER_5175,Beacon Mart #274,5541,Fuel & Service Stations,Miami,25.7617,-80.1918,US,Low
+MER_5176,Sterling Terminal #275,5912,Pharmacy & Healthcare,San Francisco,37.7749,-122.4194,US,Low
+MER_5177,Crown Mart #276,6051,Wire & Quasi-Cash,Seattle,47.6062,-122.3321,US,High
+MER_5178,Cascade Terminal #277,5944,Luxury Retail,Atlanta,33.749,-84.388,US,High
+MER_5179,Orbit Mart #278,5812,Dining & Restaurants,Atlanta,33.749,-84.388,US,Low
+MER_5180,Keystone Terminal #279,5912,Pharmacy & Healthcare,Los Angeles,34.0522,-118.2437,US,Low
+MER_5181,Apex Mart #280,5944,Luxury Retail,Toronto,43.6532,-79.3832,CA,High
+MER_5182,Metro Terminal #281,5912,Pharmacy & Healthcare,New York,40.7128,-74.006,US,Low
+MER_5183,Horizon Mart #282,5411,Grocery & Supermarkets,Seattle,47.6062,-122.3321,US,Low
+MER_5184,Summit Terminal #283,5912,Pharmacy & Healthcare,Toronto,43.6532,-79.3832,CA,Low
+MER_5185,Vertex Mart #284,5541,Fuel & Service Stations,Los Angeles,34.0522,-118.2437,US,Low
+MER_5186,BlueLine Terminal #285,5541,Fuel & Service Stations,New York,40.7128,-74.006,US,Low
+MER_5187,NorthStar Mart #286,5541,Fuel & Service Stations,Singapore,1.3521,103.8198,SG,Low
+MER_5188,Pacific Terminal #287,5912,Pharmacy & Healthcare,Toronto,43.6532,-79.3832,CA,Low
+MER_5189,Crescent Mart #288,4121,Transit & Rideshare,Miami,25.7617,-80.1918,US,Low
+MER_5190,Harbor Terminal #289,5651,Apparel & Department,Boston,42.3601,-71.0589,US,Medium
+MER_5191,Atlas Mart #290,5816,Digital Goods & Gaming,New York,40.7128,-74.006,US,High
+MER_5192,Vanguard Terminal #291,7011,Hotels & Lodging,Seattle,47.6062,-122.3321,US,Medium
+MER_5193,Prime Mart #292,4511,Airlines & Travel,Denver,39.7392,-104.9903,US,Medium
+MER_5194,Unity Terminal #293,7011,Hotels & Lodging,Boston,42.3601,-71.0589,US,Medium
+MER_5195,Beacon Mart #294,6051,Wire & Quasi-Cash,Chicago,41.8781,-87.6298,US,High
+MER_5196,Sterling Terminal #295,7011,Hotels & Lodging,Chicago,41.8781,-87.6298,US,Medium
+MER_5197,Crown Mart #296,5541,Fuel & Service Stations,Frankfurt,50.1109,8.6821,DE,Low
+MER_5198,Cascade Terminal #297,4121,Transit & Rideshare,Singapore,1.3521,103.8198,SG,Low
+MER_5199,Orbit Mart #298,5732,Electronics & Gadgets,Toronto,43.6532,-79.3832,CA,High
+MER_5200,Keystone Terminal #299,6051,Wire & Quasi-Cash,Seattle,47.6062,-122.3321,US,High
+MER_5201,Apex Mart #300,6051,Wire & Quasi-Cash,Seattle,47.6062,-122.3321,US,High
+MER_5202,Metro Terminal #301,5912,Pharmacy & Healthcare,Denver,39.7392,-104.9903,US,Low
+MER_5203,Horizon Mart #302,5816,Digital Goods & Gaming,Los Angeles,34.0522,-118.2437,US,High
+MER_5204,Summit Terminal #303,5541,Fuel & Service Stations,Chicago,41.8781,-87.6298,US,Low
+MER_5205,Vertex Mart #304,7011,Hotels & Lodging,Austin,30.2672,-97.7431,US,Medium
+MER_5206,BlueLine Terminal #305,6051,Wire & Quasi-Cash,Denver,39.7392,-104.9903,US,High
+MER_5207,NorthStar Mart #306,4121,Transit & Rideshare,New York,40.7128,-74.006,US,Low
+MER_5208,Pacific Terminal #307,4511,Airlines & Travel,Boston,42.3601,-71.0589,US,Medium
+MER_5209,Crescent Mart #308,6051,Wire & Quasi-Cash,Miami,25.7617,-80.1918,US,High
+MER_5210,Harbor Terminal #309,5732,Electronics & Gadgets,San Francisco,37.7749,-122.4194,US,High
+MER_5211,Atlas Mart #310,5812,Dining & Restaurants,Boston,42.3601,-71.0589,US,Low
+MER_5212,Vanguard Terminal #311,5541,Fuel & Service Stations,Singapore,1.3521,103.8198,SG,Low
+MER_5213,Prime Mart #312,5944,Luxury Retail,Frankfurt,50.1109,8.6821,DE,High
+MER_5214,Unity Terminal #313,4121,Transit & Rideshare,Boston,42.3601,-71.0589,US,Low
+MER_5215,Beacon Mart #314,5732,Electronics & Gadgets,Denver,39.7392,-104.9903,US,High
+MER_5216,Sterling Terminal #315,4511,Airlines & Travel,Austin,30.2672,-97.7431,US,Medium
+MER_5217,Crown Mart #316,5541,Fuel & Service Stations,Seattle,47.6062,-122.3321,US,Low
+MER_5218,Cascade Terminal #317,5732,Electronics & Gadgets,Singapore,1.3521,103.8198,SG,High
+MER_5219,Orbit Mart #318,5944,Luxury Retail,Atlanta,33.749,-84.388,US,High
+MER_5220,Keystone Terminal #319,5651,Apparel & Department,Toronto,43.6532,-79.3832,CA,Medium
+MER_5221,Apex Mart #320,5651,Apparel & Department,Denver,39.7392,-104.9903,US,Medium
+MER_5222,Metro Terminal #321,5541,Fuel & Service Stations,Los Angeles,34.0522,-118.2437,US,Low
+MER_5223,Horizon Mart #322,5912,Pharmacy & Healthcare,Frankfurt,50.1109,8.6821,DE,Low
+MER_5224,Summit Terminal #323,4511,Airlines & Travel,Frankfurt,50.1109,8.6821,DE,Medium
+MER_5225,Vertex Mart #324,5732,Electronics & Gadgets,Atlanta,33.749,-84.388,US,High
+MER_5226,BlueLine Terminal #325,6051,Wire & Quasi-Cash,San Francisco,37.7749,-122.4194,US,High
+MER_5227,NorthStar Mart #326,4121,Transit & Rideshare,Chicago,41.8781,-87.6298,US,Low
+MER_5228,Pacific Terminal #327,5912,Pharmacy & Healthcare,Los Angeles,34.0522,-118.2437,US,Low
+MER_5229,Crescent Mart #328,5732,Electronics & Gadgets,London,51.5074,-0.1278,UK,High
+MER_5230,Harbor Terminal #329,5541,Fuel & Service Stations,Los Angeles,34.0522,-118.2437,US,Low
+MER_5231,Atlas Mart #330,7011,Hotels & Lodging,San Francisco,37.7749,-122.4194,US,Medium
+MER_5232,Vanguard Terminal #331,5541,Fuel & Service Stations,Singapore,1.3521,103.8198,SG,Low
+MER_5233,Prime Mart #332,5912,Pharmacy & Healthcare,Toronto,43.6532,-79.3832,CA,Low
+MER_5234,Unity Terminal #333,4121,Transit & Rideshare,Seattle,47.6062,-122.3321,US,Low
+MER_5235,Beacon Mart #334,5651,Apparel & Department,Frankfurt,50.1109,8.6821,DE,Medium
+MER_5236,Sterling Terminal #335,5411,Grocery & Supermarkets,London,51.5074,-0.1278,UK,Low
+MER_5237,Crown Mart #336,4121,Transit & Rideshare,Miami,25.7617,-80.1918,US,Low
+MER_5238,Cascade Terminal #337,5944,Luxury Retail,Chicago,41.8781,-87.6298,US,High
+MER_5239,Orbit Mart #338,5816,Digital Goods & Gaming,San Francisco,37.7749,-122.4194,US,High
+MER_5240,Keystone Terminal #339,5411,Grocery & Supermarkets,Denver,39.7392,-104.9903,US,Low
+MER_5241,Apex Mart #340,4511,Airlines & Travel,Denver,39.7392,-104.9903,US,Medium
+MER_5242,Metro Terminal #341,5812,Dining & Restaurants,Miami,25.7617,-80.1918,US,Low
+MER_5243,Horizon Mart #342,5912,Pharmacy & Healthcare,Seattle,47.6062,-122.3321,US,Low
+MER_5244,Summit Terminal #343,7011,Hotels & Lodging,Los Angeles,34.0522,-118.2437,US,Medium
+MER_5245,Vertex Mart #344,5541,Fuel & Service Stations,Boston,42.3601,-71.0589,US,Low
+MER_5246,BlueLine Terminal #345,5812,Dining & Restaurants,New York,40.7128,-74.006,US,Low
+MER_5247,NorthStar Mart #346,7011,Hotels & Lodging,Frankfurt,50.1109,8.6821,DE,Medium
+MER_5248,Pacific Terminal #347,7011,Hotels & Lodging,Chicago,41.8781,-87.6298,US,Medium
+MER_5249,Crescent Mart #348,4511,Airlines & Travel,Miami,25.7617,-80.1918,US,Medium
+MER_5250,Harbor Terminal #349,6051,Wire & Quasi-Cash,San Francisco,37.7749,-122.4194,US,High
+MER_5251,Atlas Mart #350,5541,Fuel & Service Stations,London,51.5074,-0.1278,UK,Low
+MER_5252,Vanguard Terminal #351,5944,Luxury Retail,Singapore,1.3521,103.8198,SG,High
+MER_5253,Prime Mart #352,4121,Transit & Rideshare,Chicago,41.8781,-87.6298,US,Low
+MER_5254,Unity Terminal #353,4511,Airlines & Travel,Singapore,1.3521,103.8198,SG,Medium
+MER_5255,Beacon Mart #354,4121,Transit & Rideshare,San Francisco,37.7749,-122.4194,US,Low
+MER_5256,Sterling Terminal #355,5732,Electronics & Gadgets,San Francisco,37.7749,-122.4194,US,High
+MER_5257,Crown Mart #356,5411,Grocery & Supermarkets,Denver,39.7392,-104.9903,US,Low
+MER_5258,Cascade Terminal #357,5411,Grocery & Supermarkets,Frankfurt,50.1109,8.6821,DE,Low
+MER_5259,Orbit Mart #358,5912,Pharmacy & Healthcare,Singapore,1.3521,103.8198,SG,Low
+MER_5260,Keystone Terminal #359,5816,Digital Goods & Gaming,Atlanta,33.749,-84.388,US,High
+MER_5261,Apex Mart #360,5944,Luxury Retail,San Francisco,37.7749,-122.4194,US,High
+MER_5262,Metro Terminal #361,5541,Fuel & Service Stations,Denver,39.7392,-104.9903,US,Low
+MER_5263,Horizon Mart #362,5944,Luxury Retail,Chicago,41.8781,-87.6298,US,High
+MER_5264,Summit Terminal #363,4121,Transit & Rideshare,Seattle,47.6062,-122.3321,US,Low
+MER_5265,Vertex Mart #364,5812,Dining & Restaurants,Miami,25.7617,-80.1918,US,Low
+MER_5266,BlueLine Terminal #365,7011,Hotels & Lodging,London,51.5074,-0.1278,UK,Medium
+MER_5267,NorthStar Mart #366,5541,Fuel & Service Stations,Toronto,43.6532,-79.3832,CA,Low
+MER_5268,Pacific Terminal #367,5732,Electronics & Gadgets,Austin,30.2672,-97.7431,US,High
+MER_5269,Crescent Mart #368,6051,Wire & Quasi-Cash,Chicago,41.8781,-87.6298,US,High
+MER_5270,Harbor Terminal #369,5732,Electronics & Gadgets,Miami,25.7617,-80.1918,US,High
+MER_5271,Atlas Mart #370,5912,Pharmacy & Healthcare,Miami,25.7617,-80.1918,US,Low
+MER_5272,Vanguard Terminal #371,4121,Transit & Rideshare,Denver,39.7392,-104.9903,US,Low
+MER_5273,Prime Mart #372,4511,Airlines & Travel,New York,40.7128,-74.006,US,Medium
+MER_5274,Unity Terminal #373,5912,Pharmacy & Healthcare,Atlanta,33.749,-84.388,US,Low
+MER_5275,Beacon Mart #374,5411,Grocery & Supermarkets,Los Angeles,34.0522,-118.2437,US,Low
+MER_5276,Sterling Terminal #375,6051,Wire & Quasi-Cash,Miami,25.7617,-80.1918,US,High
+MER_5277,Crown Mart #376,6051,Wire & Quasi-Cash,Frankfurt,50.1109,8.6821,DE,High
+MER_5278,Cascade Terminal #377,5812,Dining & Restaurants,San Francisco,37.7749,-122.4194,US,Low
+MER_5279,Orbit Mart #378,5816,Digital Goods & Gaming,Miami,25.7617,-80.1918,US,High
+MER_5280,Keystone Terminal #379,7011,Hotels & Lodging,Austin,30.2672,-97.7431,US,Medium
+MER_5281,Apex Mart #380,5816,Digital Goods & Gaming,Austin,30.2672,-97.7431,US,High
+MER_5282,Metro Terminal #381,5816,Digital Goods & Gaming,Atlanta,33.749,-84.388,US,High
+MER_5283,Horizon Mart #382,5732,Electronics & Gadgets,New York,40.7128,-74.006,US,High
+MER_5284,Summit Terminal #383,5732,Electronics & Gadgets,London,51.5074,-0.1278,UK,High
+MER_5285,Vertex Mart #384,5732,Electronics & Gadgets,Los Angeles,34.0522,-118.2437,US,High
+MER_5286,BlueLine Terminal #385,5912,Pharmacy & Healthcare,Atlanta,33.749,-84.388,US,Low
+MER_5287,NorthStar Mart #386,5541,Fuel & Service Stations,Atlanta,33.749,-84.388,US,Low
+MER_5288,Pacific Terminal #387,4121,Transit & Rideshare,Los Angeles,34.0522,-118.2437,US,Low
+MER_5289,Crescent Mart #388,5541,Fuel & Service Stations,London,51.5074,-0.1278,UK,Low
+MER_5290,Harbor Terminal #389,4121,Transit & Rideshare,San Francisco,37.7749,-122.4194,US,Low
+MER_5291,Atlas Mart #390,5812,Dining & Restaurants,Frankfurt,50.1109,8.6821,DE,Low
+MER_5292,Vanguard Terminal #391,5816,Digital Goods & Gaming,Boston,42.3601,-71.0589,US,High
+MER_5293,Prime Mart #392,4121,Transit & Rideshare,Seattle,47.6062,-122.3321,US,Low
+MER_5294,Unity Terminal #393,5541,Fuel & Service Stations,Miami,25.7617,-80.1918,US,Low
+MER_5295,Beacon Mart #394,5541,Fuel & Service Stations,Singapore,1.3521,103.8198,SG,Low
+MER_5296,Sterling Terminal #395,5816,Digital Goods & Gaming,Boston,42.3601,-71.0589,US,High
+MER_5297,Crown Mart #396,5816,Digital Goods & Gaming,Frankfurt,50.1109,8.6821,DE,High
+MER_5298,Cascade Terminal #397,5912,Pharmacy & Healthcare,London,51.5074,-0.1278,UK,Low
+MER_5299,Orbit Mart #398,5541,Fuel & Service Stations,Austin,30.2672,-97.7431,US,Low
+MER_5300,Keystone Terminal #399,5912,Pharmacy & Healthcare,San Francisco,37.7749,-122.4194,US,Low
+MER_5301,Apex Mart #400,4121,Transit & Rideshare,Seattle,47.6062,-122.3321,US,Low
+MER_5302,Metro Terminal #401,5812,Dining & Restaurants,Atlanta,33.749,-84.388,US,Low
+MER_5303,Horizon Mart #402,5732,Electronics & Gadgets,Miami,25.7617,-80.1918,US,High
+MER_5304,Summit Terminal #403,4121,Transit & Rideshare,Seattle,47.6062,-122.3321,US,Low
+MER_5305,Vertex Mart #404,4511,Airlines & Travel,Frankfurt,50.1109,8.6821,DE,Medium
+MER_5306,BlueLine Terminal #405,5732,Electronics & Gadgets,Seattle,47.6062,-122.3321,US,High
+MER_5307,NorthStar Mart #406,4511,Airlines & Travel,Los Angeles,34.0522,-118.2437,US,Medium
+MER_5308,Pacific Terminal #407,5541,Fuel & Service Stations,Boston,42.3601,-71.0589,US,Low
+MER_5309,Crescent Mart #408,5541,Fuel & Service Stations,Denver,39.7392,-104.9903,US,Low
+MER_5310,Harbor Terminal #409,4121,Transit & Rideshare,Atlanta,33.749,-84.388,US,Low
+MER_5311,Atlas Mart #410,5411,Grocery & Supermarkets,Boston,42.3601,-71.0589,US,Low
+MER_5312,Vanguard Terminal #411,7011,Hotels & Lodging,Boston,42.3601,-71.0589,US,Medium
+MER_5313,Prime Mart #412,5651,Apparel & Department,Singapore,1.3521,103.8198,SG,Medium
+MER_5314,Unity Terminal #413,5944,Luxury Retail,Chicago,41.8781,-87.6298,US,High
+MER_5315,Beacon Mart #414,4511,Airlines & Travel,Austin,30.2672,-97.7431,US,Medium
+MER_5316,Sterling Terminal #415,5912,Pharmacy & Healthcare,Boston,42.3601,-71.0589,US,Low
+MER_5317,Crown Mart #416,4511,Airlines & Travel,Singapore,1.3521,103.8198,SG,Medium
+MER_5318,Cascade Terminal #417,5541,Fuel & Service Stations,Frankfurt,50.1109,8.6821,DE,Low
+MER_5319,Orbit Mart #418,4121,Transit & Rideshare,Singapore,1.3521,103.8198,SG,Low
+MER_5320,Keystone Terminal #419,5816,Digital Goods & Gaming,San Francisco,37.7749,-122.4194,US,High

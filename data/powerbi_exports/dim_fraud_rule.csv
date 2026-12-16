@@ -1,0 +1,7 @@
+rule_code,rule_description,risk_weight,rule_family
+NONE,No Rule Triggered,0,Legitimate Baseline
+R1_VELOCITY_BURST,Rolling 10-Min Velocity (>=3 Txns),30,Velocity
+R2_HIGH_AMOUNT_ZSCORE,Personal Z-Score >=3.2 & >=1.35x MCC P95,25,Amount Outlier
+R3_MIDNIGHT_HIGH_RISK_ECOM,Midnight (00-04h) High-Risk CNP,20,Temporal / Channel
+R4_IMPOSSIBLE_TRAVEL,Physical POS/ATM >=500km in <=45m,35,Geo-Velocity
+R5_MICRO_PROBE_CASHOUT,Probe <=$5 Followed by >=$380 in <=15m,30,Sequence Pattern
